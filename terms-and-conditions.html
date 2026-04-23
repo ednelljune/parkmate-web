@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ParkMate Terms and Conditions</title>
+    <meta name="description" content="Terms and Conditions for ParkMate." />
+    <meta name="theme-color" content="#0b1f33" />
+    <link rel="icon" href="./parkmate-logo.svg" type="image/svg+xml" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-[#0b1f33] text-slate-100">
+    <!-- Navigation -->
+    <nav
+        class="fixed top-0 left-0 right-0 z-50 bg-[#0b1f33]/80 backdrop-blur-md border-b border-white/5 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex items-center justify-between h-20">
+            <!-- Logo -->
+            <a href="./index.html" class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                <img src="./parkmate-logo.svg" alt="ParkMate Logo"
+                    class="w-10 h-10 shadow-lg shadow-emerald-500/20 rounded-xl" />
+                <span class="text-2xl font-bold tracking-tight text-white">ParkMate</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="./index.html#features"
+                    class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Features</a>
+                <a href="./index.html#how-it-works"
+                    class="text-sm font-medium text-slate-300 hover:text-white transition-colors">How it Works</a>
+                <a href="./index.html#problem" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">The
+                    Problem</a>
+                <a href="./index.html#contact" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Contact</a>
+            </div>
+
+            <!-- Mobile menu button -->
+            <div class="md:hidden">
+                <button onclick="toggleMobileMenu()"
+                    aria-controls="mobile-menu"
+                    aria-expanded="false"
+                    aria-label="Open main menu"
+                    class="text-slate-300 hover:text-white p-2">
+                    <i data-lucide="menu" aria-hidden="true" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0c233d] border-b border-white/5 py-4 flex flex-col gap-4">
+            <a href="./index.html#features" class="px-4 text-base font-medium text-slate-300 hover:text-white">Features</a>
+            <a href="./index.html#how-it-works" class="px-4 text-base font-medium text-slate-300 hover:text-white">How it Works</a>
+            <a href="./index.html#problem" class="px-4 text-base font-medium text-slate-300 hover:text-white">The Problem</a>
+            <a href="./index.html#contact" class="px-4 text-base font-medium text-slate-300 hover:text-white">Contact</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32">
+
+        <div class="mt-6 rounded-[32px] border border-white/10 bg-slate-900/70 p-8 sm:p-10 shadow-2xl">
+            <div class="mb-8">
+                <p
+                    class="mb-4 inline-flex rounded-full border border-sky-500/20 bg-sky-500/10 px-3 py-1 text-sm font-semibold text-sky-300">
+                    Terms and Conditions
+                </p>
+                <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white">ParkMate Terms and Conditions</h1>
+                <p class="mt-4 text-sm text-slate-400">Effective Date: 14 April 2026<br />Last Updated: 14 April 2026</p>
+            </div>
+
+            <div class="space-y-8 text-slate-300">
+                <section>
+                    <p>These Terms govern your use of the ParkMate mobile app and related services provided by ParkMate. By using ParkMate, you agree to these Terms.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-white">1. Service Scope</h2>
+                    <p class="mt-4">ParkMate provides tools and information related to parking, including parking zone discovery, live or recent parking reports, spot claim features, timers, notifications, profiles, leaderboards, and map-based directions.</p>
+                    <p class="mt-4">ParkMate is an informational tool only. It does not guarantee that parking is available, lawful, safe, accurate, current, or suitable for your needs.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-white">2. User Responsibilities</h2>
+                    <ul class="mt-4 list-disc space-y-2 pl-6">
+                        <li>Provide accurate account information and protect your credentials.</li>
+                        <li>Check signage, restrictions, permits, meter rules, and local laws before parking.</li>
+                        <li>Do not submit false, manipulated, abusive, fraudulent, or spammy parking reports.</li>
+                        <li>Do not interfere with the app, misuse automation, or attempt unauthorized access.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-white">3. User Content</h2>
+                    <p class="mt-4">If you submit reports, claims, flags, or other content through ParkMate, you represent that the submission is accurate to the best of your knowledge and does not violate any law or third-party right. You grant ParkMate a non-exclusive, worldwide, royalty-free license to use that content as needed to operate, improve, and promote the service.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-white">4. Suspension and Termination</h2>
+                    <p class="mt-4">We may suspend, restrict, or terminate access if you violate these Terms, create risk for users or the service, if we are required to do so by law, or if we discontinue all or part of the service.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-white">5. Disclaimers and Liability</h2>
+                    <p class="mt-4">To the maximum extent permitted by law, ParkMate is provided "as is" and "as available" without warranties of accuracy, reliability, availability, fitness for a particular purpose, non-infringement, or merchantability.</p>
+                    <p class="mt-4">ParkMate is not responsible for fines, towing, penalties, missed time limits, permit violations, or similar parking-related loss.</p>
+                    <p class="mt-4">To the maximum extent permitted by law, total liability for claims relating to the service will not exceed the greater of the amount you paid us for the service in the 12 months before the claim, or AUD $100.</p>
+                    <p class="mt-4">Our services come with guarantees that cannot be excluded under the Australian Consumer Law.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-white">6. Governing Law</h2>
+                    <p class="mt-4">These Terms are governed by the laws of Victoria, Australia, unless applicable law requires otherwise.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-white">7. Contact Us</h2>
+                    <p class="mt-4 font-semibold text-white">ParkMate<br />support@getparkmate.app<br />Melbourne VIC, Australia</p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-white/10 bg-[#071524] py-12">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <i data-lucide="map-pin" class="text-blue-500 w-6 h-6" aria-hidden="true"></i>
+                <span class="text-xl font-bold text-white tracking-tight">ParkMate</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 md:gap-8">
+                <a href="./index.html#features" class="text-sm text-slate-400 hover:text-white transition-colors">Features</a>
+                <a href="./privacy-policy.html" class="text-sm text-slate-400 hover:text-white transition-colors">Privacy Policy</a>
+                <span class="text-sm font-semibold text-white">Terms and Conditions</span>
+                <a href="mailto:support@getparkmate.app?subject=ParkMate%20Support%20Request" class="text-sm text-slate-400 hover:text-white transition-colors">Contact Support</a>
+            </div>
+            <p class="text-slate-500 text-sm">© 2026 ParkMate. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const button = event.target.closest('button');
+            const isExpanded = button.getAttribute('aria-expanded') === 'true';
+            menu.classList.toggle('hidden');
+            button.setAttribute('aria-expanded', !isExpanded);
+            button.setAttribute('aria-label', isExpanded ? 'Open main menu' : 'Close main menu');
+        }
+    </script>
+</body>
+
+</html>
