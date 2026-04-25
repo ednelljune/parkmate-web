@@ -124,14 +124,14 @@
             }
         }
 
-        /* iPhone 17 Pro Max Mockup Styles */
-        .iphone-17-frame {
+        /* iPhone 16e Mockup Styles */
+        .iphone-16e-frame {
             position: relative;
-            width: 320px;
-            height: 660px;
+            width: 280px;
+            height: 580px;
             background: #0b1f33;
-            border-radius: 56px;
-            border: 11px solid #1c1c1e; /* Titanium-like bezel */
+            border-radius: 48px;
+            border: 10px solid #1c1c1e; /* Titanium-like bezel */
             box-shadow: 
                 0 0 0 2px #3a3a3c,
                 0 25px 50px -12px rgba(0, 0, 0, 0.7);
@@ -139,7 +139,7 @@
             z-index: 10;
         }
 
-        .iphone-17-frame::before {
+        .iphone-16e-frame::before {
             content: '';
             position: absolute;
             top: 0;
@@ -155,11 +155,11 @@
         /* Dynamic Island */
         .dynamic-island {
             position: absolute;
-            top: 11px;
+            top: 10px;
             left: 50%;
             transform: translateX(-50%);
-            width: 85px;
-            height: 26px;
+            width: 75px;
+            height: 22px;
             background: #000;
             border-radius: 20px;
             z-index: 100;
@@ -182,9 +182,9 @@
         .iphone-power-button {
             position: absolute;
             right: -14px;
-            top: 160px;
+            top: 140px;
             width: 4px;
-            height: 65px;
+            height: 55px;
             background: #2c2c2e;
             border-radius: 0 4px 4px 0;
             border: 1px solid #3a3a3c;
@@ -195,10 +195,10 @@
         .iphone-left-buttons {
             position: absolute;
             left: -14px;
-            top: 100px;
+            top: 90px;
             display: flex;
             flex-direction: column;
-            gap: 15px;
+            gap: 12px;
         }
 
         .iphone-action-button {
@@ -212,7 +212,7 @@
 
         .iphone-vol-button {
             width: 4px;
-            height: 55px;
+            height: 48px;
             background: #2c2c2e;
             border-radius: 4px 0 0 4px;
             border: 1px solid #3a3a3c;
@@ -343,7 +343,7 @@
                         class="absolute inset-0 bg-gradient-to-tr from-blue-500/10 to-transparent rounded-full blur-[80px]">
                     </div>
 
-                    <!-- iPhone 17 Pro Max Mockup -->
+                    <!-- iPhone 16e Mockup -->
                     <div class="relative transform lg:translate-x-12">
                         <!-- Left Buttons -->
                         <div class="iphone-left-buttons">
@@ -356,7 +356,7 @@
                         <div class="iphone-power-button"></div>
 
                         <!-- Main Frame -->
-                        <div class="iphone-17-frame">
+                        <div class="iphone-16e-frame">
                             <!-- Dynamic Island -->
                             <div class="dynamic-island">
                                 <div class="dynamic-island-camera"></div>
@@ -381,31 +381,31 @@
                                         </svg>
 
                                         <div
-                                            class="absolute top-[100px] right-[80px] w-10 h-10 bg-green-500 rounded-full flex items-center justify-center shadow-lg shadow-green-500/40 animate-bounce">
+                                            class="absolute top-[18%] right-[25%] w-9 h-9 bg-green-500 rounded-full flex items-center justify-center shadow-lg shadow-green-500/40 animate-bounce">
                                             <span class="text-white font-bold text-xs">P</span>
                                         </div>
                                         <div
-                                            class="absolute top-[250px] left-[80px] w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center shadow-lg shadow-blue-500/40 opacity-70">
-                                            <span class="text-white font-bold text-[10px]">P</span>
+                                            class="absolute top-[45%] left-[25%] w-7 h-7 bg-blue-500 rounded-full flex items-center justify-center shadow-lg shadow-blue-500/40 opacity-70">
+                                            <span class="text-white font-bold text-[9px]">P</span>
                                         </div>
 
                                         <!-- Car Position -->
                                         <div
-                                            class="absolute bottom-[100px] left-[130px] w-12 h-12 bg-white/20 dark:bg-white/10 rounded-full flex items-center justify-center backdrop-blur-md border border-slate-300 dark:border-white/20 transition-colors">
-                                            <div class="w-4 h-4 bg-blue-400 rounded-full shadow-[0_0_15px_rgba(96,165,250,1)]">
+                                            class="absolute bottom-[20%] left-[45%] w-10 h-10 bg-white/20 dark:bg-white/10 rounded-full flex items-center justify-center backdrop-blur-md border border-slate-300 dark:border-white/20 transition-colors">
+                                            <div class="w-3 h-3 bg-blue-400 rounded-full shadow-[0_0_12px_rgba(96,165,250,1)]">
                                             </div>
                                         </div>
                                     </div>
 
                                     <!-- Bottom Sheet UI -->
                                     <div
-                                        class="absolute bottom-0 inset-x-0 h-[45%] bg-white dark:bg-slate-900 rounded-t-[32px] border-t border-slate-200 dark:border-white/5 p-6 pb-10 flex flex-col shadow-[0_-20px_40px_rgba(0,0,0,0.1)] dark:shadow-[0_-20px_40px_rgba(0,0,0,0.5)] transition-colors duration-300">
-                                        <div class="w-12 h-1 bg-slate-300 dark:bg-slate-700 rounded-full mx-auto mb-6"></div>
-                                        <h3 class="text-slate-900 dark:text-white font-bold text-xl mb-1">Victoria St. Parking</h3>
-                                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-4">2 spots available • 4 min away</p>
+                                        class="absolute bottom-0 inset-x-0 h-[48%] bg-white dark:bg-slate-900 rounded-t-[32px] border-t border-slate-200 dark:border-white/5 p-5 pb-8 flex flex-col shadow-[0_-20px_40px_rgba(0,0,0,0.1)] dark:shadow-[0_-20px_40px_rgba(0,0,0,0.5)] transition-colors duration-300">
+                                        <div class="w-10 h-1 bg-slate-300 dark:bg-slate-700 rounded-full mx-auto mb-5"></div>
+                                        <h3 class="text-slate-900 dark:text-white font-bold text-lg mb-1">Victoria St. Parking</h3>
+                                        <p class="text-slate-500 dark:text-slate-400 text-xs mb-4">2 spots available • 4 min away</p>
 
-                                        <div class="flex gap-3 mb-6">
-                                            <div class="flex-1 bg-slate-100 dark:bg-slate-800 rounded-xl p-3 flex items-center gap-3 transition-colors">
+                                        <div class="flex gap-2 mb-5">
+                                            <div class="flex-1 bg-slate-100 dark:bg-slate-800 rounded-xl p-2.5 flex items-center gap-2 transition-colors">
                                                 <i data-lucide="clock" class="text-blue-500 dark:text-blue-400 w-5 h-5"></i>
                                                 <div>
                                                     <p class="text-xs text-slate-500 dark:text-slate-400">Time Limit</p>
@@ -541,7 +541,7 @@
                     <!-- Background Glow -->
                     <div class="absolute inset-0 bg-blue-500/10 rounded-full blur-[100px] transform scale-75 opacity-50"></div>
                     
-                    <!-- iPhone 17 Pro Max Mockup -->
+                    <!-- iPhone 16e Mockup -->
                     <div class="relative">
                         <!-- Left Buttons -->
                         <div class="iphone-left-buttons">
@@ -554,7 +554,7 @@
                         <div class="iphone-power-button"></div>
 
                         <!-- Main Frame -->
-                        <div class="iphone-17-frame">
+                        <div class="iphone-16e-frame">
                             <!-- Dynamic Island -->
                             <div class="dynamic-island">
                                 <div class="dynamic-island-camera"></div>
@@ -687,10 +687,10 @@
                                     <!-- State 2: Claim the spot -->
                                     <div id="mock-state-2"
                                         class="absolute inset-0 z-20 flex flex-col justify-end transition-opacity duration-500 opacity-0 pointer-events-none">
-                                        <div class="bg-white dark:bg-slate-900 rounded-t-[32px] border-t border-slate-200 dark:border-white/10 p-6 pb-12 shadow-[0_-20px_40px_rgba(0,0,0,0.1)] dark:shadow-[0_-20px_40px_rgba(0,0,0,0.5)] transform translate-y-full transition-transform duration-500 pointer-events-auto"
+                                        <div class="bg-white dark:bg-slate-900 rounded-t-[32px] border-t border-slate-200 dark:border-white/10 p-5 pb-10 shadow-[0_-20px_40px_rgba(0,0,0,0.1)] dark:shadow-[0_-20px_40px_rgba(0,0,0,0.5)] transform translate-y-full transition-transform duration-500 pointer-events-auto"
                                             id="mock-sheet-2">
-                                            <div class="w-12 h-1 bg-slate-300 dark:bg-slate-700 rounded-full mx-auto mb-6"></div>
-                                            <h3 class="text-slate-900 dark:text-white font-bold text-2xl mb-1">Bourke St Zone</h3>
+                                            <div class="w-10 h-1 bg-slate-300 dark:bg-slate-700 rounded-full mx-auto mb-5"></div>
+                                            <h3 class="text-slate-900 dark:text-white font-bold text-xl mb-1">Bourke St Zone</h3>
                                             <p class="text-emerald-600 dark:text-emerald-400 text-sm mb-6 flex items-center gap-1"><i
                                                     data-lucide="clock" class="w-4 h-4"></i> Reported just now</p>
 
@@ -708,18 +708,18 @@
                                     <div id="mock-state-3"
                                         class="absolute inset-0 z-30 flex flex-col items-center justify-center bg-white dark:bg-[#0b1f33] transition-opacity duration-500 opacity-0 pointer-events-none transition-colors">
                                         <div
-                                            class="w-20 h-20 bg-emerald-500/10 border-4 border-emerald-500 rounded-full flex items-center justify-center mb-6 shadow-[0_0_30px_rgba(16,185,129,0.2)] dark:shadow-[0_0_30px_rgba(16,185,129,0.3)]">
-                                            <i data-lucide="check" class="text-emerald-500 dark:text-emerald-400 w-10 h-10 animate-pulse"></i>
+                                            class="w-16 h-16 bg-emerald-500/10 border-4 border-emerald-500 rounded-full flex items-center justify-center mb-5 shadow-[0_0_30px_rgba(16,185,129,0.2)] dark:shadow-[0_0_30px_rgba(16,185,129,0.3)]">
+                                            <i data-lucide="check" class="text-emerald-500 dark:text-emerald-400 w-8 h-8 animate-pulse"></i>
                                         </div>
-                                        <h3 class="text-slate-900 dark:text-white font-bold text-3xl mb-2">Parked!</h3>
-                                        <p class="text-slate-500 dark:text-slate-400 text-base mb-8">Bourke St Zone</p>
+                                        <h3 class="text-slate-900 dark:text-white font-bold text-2xl mb-1">Parked!</h3>
+                                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Bourke St Zone</p>
 
-                                        <div class="bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-white/5 px-10 py-5 rounded-3xl mb-4 w-[85%] transition-colors">
+                                        <div class="bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-white/5 px-8 py-4 rounded-3xl mb-4 w-[85%] transition-colors">
                                             <p
-                                                class="text-xs text-slate-500 uppercase tracking-widest text-center mb-2 font-semibold flex items-center justify-center gap-1">
+                                                class="text-[10px] text-slate-500 uppercase tracking-widest text-center mb-1 font-semibold flex items-center justify-center gap-1">
                                                 <i data-lucide="clock" class="w-3 h-3"></i> 1P Limit
                                             </p>
-                                            <p class="text-4xl font-mono text-slate-900 dark:text-white text-center tabular-nums"><span
+                                            <p class="text-3xl font-mono text-slate-900 dark:text-white text-center tabular-nums"><span
                                                     id="mock-timer-min">59</span>:<span id="mock-timer-sec">59</span></p>
                                         </div>
                                     </div>
