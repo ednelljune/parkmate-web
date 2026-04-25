@@ -326,8 +326,8 @@
                     <div class="fade-in-up delay-300 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                         <a href="#join-beta"
                             class="bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-4 rounded-full text-base font-semibold transition-all shadow-lg shadow-emerald-600/30 hover:shadow-emerald-600/50 flex items-center justify-center gap-2">
-                            Join the TestFlight Beta
-                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                            Get Early Access
+                            <i data-lucide="download" class="w-5 h-5"></i>
                         </a>
                         <a href="#how-it-works"
                             class="bg-slate-200 dark:bg-white/5 hover:bg-slate-300 dark:hover:bg-white/10 text-slate-900 dark:text-white border border-slate-300 dark:border-white/10 px-8 py-4 rounded-full text-base font-semibold transition-colors flex items-center justify-center gap-2">
@@ -873,27 +873,58 @@
                 We are currently launching our exclusive Early Access beta. Step up to be one of our founding testers to experience ParkMate and help shape the future of parking in Victoria.
             </p>
             
-            <div class="flex flex-col items-center justify-center gap-6 mt-4">
-                <!-- Mobile CTA / Button (Visible on small screens) -->
-                <a href="https://testflight.apple.com/join/dj73AP9F" target="_blank" rel="noopener noreferrer"
-                    class="bg-slate-900 dark:bg-white text-white dark:text-[#0b1f33] px-10 py-5 rounded-full text-lg font-bold hover:shadow-xl transition-all shadow-2xl flex items-center justify-center gap-2 group md:hidden w-full max-w-sm">
-                    Join via TestFlight
-                    <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
-                </a>
-
-                <!-- QR Code Box (Visible on medium+ screens) -->
-                <div class="bg-white dark:bg-slate-800/80 backdrop-blur-md p-8 rounded-3xl border border-slate-200 dark:border-white/10 shadow-xl dark:shadow-2xl hidden md:flex flex-col items-center gap-5 hover:-translate-y-2 transition-transform duration-300 group">
-                    <div class="bg-white p-4 rounded-2xl relative shadow-md">
-                        <div class="absolute inset-0 border-2 border-emerald-500 rounded-2xl animate-pulse opacity-50"></div>
-                        <img src="./testflight-qr.svg" alt="Scan to join TestFlight" class="w-48 h-48 rounded-xl relative z-10" />
+            <div class="grid md:grid-cols-2 gap-8 mt-12 w-full max-w-5xl">
+                <!-- iOS Card -->
+                <div class="bg-white dark:bg-slate-800/80 backdrop-blur-md p-8 rounded-[32px] border border-slate-200 dark:border-white/10 shadow-xl flex flex-col items-center gap-6 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-16 h-16 bg-slate-900 dark:bg-white rounded-2xl flex items-center justify-center text-white dark:text-[#0b1f33] shadow-lg transition-colors overflow-hidden">
+                        <img src="./apple-logo.png" alt="Apple Logo" class="w-10 h-10 object-contain" />
                     </div>
                     <div class="text-center">
-                        <p class="text-slate-900 dark:text-white font-bold text-xl inline-flex items-center gap-2 mb-1">
-                            <i data-lucide="smartphone" class="w-6 h-6 text-emerald-500 dark:text-emerald-400"></i>
-                            Scan to Download
-                        </p>
-                        <p class="text-slate-500 dark:text-slate-400 text-sm">Open your camera to join TestFlight</p>
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">iOS TestFlight</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Join our official iOS beta testing program via Apple TestFlight.</p>
                     </div>
+                    
+                    <!-- Desktop QR -->
+                    <div class="hidden lg:block bg-white p-4 rounded-2xl relative shadow-inner mb-2 border border-slate-100">
+                        <img src="./testflight-qr.svg" alt="Scan to join TestFlight" class="w-32 h-32 rounded-lg" />
+                    </div>
+                    
+                    <a href="https://testflight.apple.com/join/dj73AP9F" target="_blank" rel="noopener noreferrer"
+                        class="w-full bg-slate-900 dark:bg-white text-white dark:text-[#0b1f33] py-4 rounded-2xl font-bold hover:opacity-90 transition-all flex items-center justify-center gap-2 group">
+                        Join TestFlight
+                        <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Android Card -->
+                <div class="bg-white dark:bg-slate-800/80 backdrop-blur-md p-8 rounded-[32px] border border-slate-200 dark:border-white/10 shadow-xl flex flex-col items-center gap-6 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-16 h-16 bg-emerald-500 rounded-2xl flex items-center justify-center text-white shadow-lg">
+                        <svg viewBox="0 0 24 24" class="w-10 h-10" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.523 15.341c-.48 0-.871-.39-.871-.87 0-.48.391-.871.871-.871.48 0 .87.391.87.871 0 .48-.39.87-.87.87M6.477 15.341c-.48 0-.871-.39-.871-.87 0-.48.391-.871.871-.871.48 0 .87.391.87.871 0 .48-.39.87-.87.87m11.37-4.103l1.942-3.362a.417.417 0 00-.154-.568.417.417 0 00-.568.154l-1.968 3.41c-1.435-.653-3.132-1.025-4.974-1.025-1.843 0-3.54.372-4.975 1.026L5.183 7.462a.417.417 0 00-.568-.154.417.417 0 00-.154.568l1.942 3.362C3.607 12.659 1.868 15.244 1.741 18.259h20.518c-.127-3.015-1.866-5.6-4.412-7.021"/>
+                        </svg>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">Android Beta</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Download the APK directly to your device to start testing.</p>
+                    </div>
+
+                    <div class="flex-1 flex flex-col justify-center w-full">
+                        <div class="bg-emerald-500/10 border border-emerald-500/20 rounded-2xl p-4 mb-6">
+                            <div class="flex items-start gap-3">
+                                <i data-lucide="info" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 mt-0.5"></i>
+                                <p class="text-xs text-emerald-800 dark:text-emerald-300 leading-relaxed">
+                                    <span class="font-bold block mb-1">Installation Guide:</span>
+                                    Ensure you enable <span class="font-bold underline">"Install unknown apps"</span> in your browser or file manager settings to complete the installation.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://drive.google.com/file/d/1hHeyyniHY_fczS7BFQCADPM9W4BaCkU7/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+                        class="w-full bg-emerald-600 text-white py-4 rounded-2xl font-bold hover:bg-emerald-500 transition-all shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 group">
+                        Download APK
+                        <i data-lucide="download" class="w-5 h-5 group-hover:translate-y-0.5 transition-transform"></i>
+                    </a>
                 </div>
             </div>
         </div>
